@@ -2,5 +2,54 @@
   "title": "Back End · Group C1 (JS/TS fullstack)",
   "description": "A backend course for frontend developers in JavaScript and TypeScript: about nine months, 2 h a day, self-study. You finish as a fullstack engineer.",
   "lessons": [{ "file": "0.0 Course plan.md", "id": "course-plan" }],
-  "modules": []
+  "modules": [
+    {
+      "id": "foundations",
+      "title": "Foundations",
+      "page": "module-1/1.0 Module 1. Foundations.md",
+      "lessons": []
+    },
+    {
+      "id": "production-correctness",
+      "title": "Production correctness",
+      "page": "module-2/2.0 Module 2. Production correctness.md",
+      "lessons": []
+    },
+    {
+      "id": "nestjs-jobs-email-sign-in",
+      "title": "NestJS, background jobs, email and sign-in",
+      "page": "module-3/3.0 Module 3. NestJS, background jobs, email and sign-in.md",
+      "lessons": []
+    },
+    {
+      "id": "accounts-media-files-real-time",
+      "title": "Accounts, media, files and real time",
+      "page": "module-4/4.0 Module 4. Accounts, media, files and real time.md",
+      "lessons": []
+    },
+    {
+      "id": "data-change-observability",
+      "title": "Polyglot data, safe change and observability",
+      "page": "module-5/5.0 Module 5. Polyglot data, safe change and observability.md",
+      "lessons": []
+    },
+    {
+      "id": "microservices",
+      "title": "Microservices",
+      "page": "module-6/6.0 Module 6. Microservices.md",
+      "lessons": []
+    },
+    {
+      "id": "ai-tenant-isolation",
+      "title": "AI features and tenant isolation",
+      "page": "module-7/7.0 Module 7. AI features and tenant isolation.md",
+      "lessons": []
+    },
+    {
+      "id": "kubernetes-delivery-design",
+      "title": "Kubernetes, delivery and system design",
+      "page": "module-8/8.0 Module 8. Kubernetes, delivery and system design.md",
+      "lessons": []
+    }
+  ]
 }
