@@ -1,6 +1,6 @@
 {
   "title": "Back End · Group C1 (JS/TS fullstack)",
-  "description": "Backend for front-end developers in JavaScript and TypeScript: a hands-on 1-month core, then optional tracks.",
+  "description": "A backend course for frontend developers in JavaScript and TypeScript: about nine months, 2 h a day, self-study. You finish as a fullstack engineer.",
   "lessons": [{ "file": "0.0 Course plan.md", "id": "course-plan" }],
   "modules": []
 }
