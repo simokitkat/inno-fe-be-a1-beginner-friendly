@@ -7,7 +7,7 @@
       "id": "foundations",
       "title": "Foundations",
       "page": "module-1/1.0 Module 1. Foundations.md",
-      "lessons": []
+      "lessons": [{ "file": "module-1/1.1 HTTP from first principles.md", "id": "m1-d01" }]
     },
     {
       "id": "production-correctness",
