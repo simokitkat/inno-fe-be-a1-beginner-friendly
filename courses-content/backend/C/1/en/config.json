@@ -7,7 +7,10 @@
       "id": "foundations",
       "title": "Foundations",
       "page": "module-1/1.0 Module 1. Foundations.md",
-      "lessons": [{ "file": "module-1/1.1 HTTP from first principles.md", "id": "m1-d01" }]
+      "lessons": [
+        { "file": "module-1/1.1 HTTP from first principles.md", "id": "m1-d01" },
+        { "file": "module-1/1.2 Express 5 and the layered architecture.md", "id": "m1-d02" }
+      ]
     },
     {
       "id": "production-correctness",
