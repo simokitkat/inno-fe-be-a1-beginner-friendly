@@ -61,6 +61,11 @@ npx vitest run -t "resolveLink"                # filter by test name
 - Every code fence needs a language (no auto-detect); `mermaid` fence = diagram
 - Headings get slug IDs; `#anchor` links depend on them
 
+## Working on C1 (`courses-content/backend/C/1/en/`)
+
+- The authoring rules live in `0.0 Course plan.md` (§6 Day page anatomy, §14 Authoring guide), and `0.0 Day specs.md` holds each day's content. Read both before changing a C1 page, and keep page, spec and plan in agreement in the same change.
+- When the course owner suggests a change, give your honest take first, including disagreement and why, and wait for a go-ahead. Then change only what was asked: no extra rules, rewrites or "while I'm here" edits. If the request is ambiguous, ask instead of guessing.
+
 ## Gotchas
 
 - `vite.config.ts` uses `@lovable.dev/vite-tanstack-config` — **do not add** TanStack Start, React, Tailwind, tsconfig paths, nitro, `@` alias, etc. again (duplicates break). Pass extra Vite config via `defineConfig({ vite: { … } })`.

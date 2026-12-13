@@ -61,6 +61,11 @@ npx tsc                                      # typecheck; no script, lint or bui
   - Give every code fence a language. Highlighting doesn't auto-detect languages, and a `mermaid` fence renders as a diagram.
   - Headings get slug IDs, and `#anchor` links from other lessons depend on them.
 
+## Working on C1 (`courses-content/backend/C/1/en/`)
+
+- The authoring rules live in `0.0 Course plan.md` (§6 Day page anatomy, §14 Authoring guide), and `0.0 Day specs.md` holds each day's content. Read both before changing a C1 page, and keep page, spec and plan in agreement in the same change.
+- When the course owner suggests a change, give your honest take first, including disagreement and why, and wait for a go-ahead. Then change only what was asked: no extra rules, rewrites or "while I'm here" edits. If the request is ambiguous, ask instead of guessing.
+
 ## Gotchas
 
 - `vite.config.ts` uses `@lovable.dev/vite-tanstack-config`. It already adds TanStack Start, React, Tailwind, tsconfig paths, nitro, the `@` → `src` alias and more. Don't add those plugins again, because duplicates break the app. Pass extra Vite config through `defineConfig({ vite: { … } })`.
